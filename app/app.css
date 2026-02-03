@@ -13,3 +13,9 @@ body {
     color-scheme: dark;
   }
 }
+
+.app-container { 
+  max-height: 100vh;
+}
+
+
